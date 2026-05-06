@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meridian — Ideas Worth Reading</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="noise"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand">
+                <span class="brand-dot"></span>
+                <span class="brand-name">Meridian</span>
+            </div>
+            <nav class="nav">
+                <a href="#">BLOG</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <p class="hero-label">BLOGS OF THE DAY</p>
+        <h1 class="hero-title">
+            Ideas shaping
+            <em>how we build</em>
+            the future.
+        </h1>
+        <p class="hero-sub">Curated essays on design, engineering, and the overlap between them. No noise, just signal.
+        </p>
+        <div class="hero-line"></div>
+    </section>
+
+    <main class="grid-wrapper">
+
+        <!-- FEATURED / LARGE CARD -->
+        <article class="post-card card--featured" style="--i:0">
+            <div class="card-tag">Featured</div>
+            <div class="card-number">01</div>
+            <div class="card-body">
+                <div class="post-meta">
+                    <span class="author">Zara Okafor</span>
+                    <span class="sep">·</span>
+                    <span class="date">May 4, 2026</span>
+                </div>
+                <h2 class="post-title">The End of the Interface Era: Why Ambient Computing Changes Everything</h2>
+                <p class="post-summary">
+                    Screens are disappearing into walls, wrists, and glasses. As computing becomes truly ambient, the
+                    visual language we've spent 40 years perfecting is being quietly retired. Here's what replaces it.
+                </p>
+            </div>
+            <a href="#" class="card-link" aria-label="Read more"></a>
+            <div class="card-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M7 17L17 7M17 7H7M17 7v10" />
+                </svg>
+            </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="post-card" style="--i:1">
+            <div class="card-number">02</div>
+            <div class="card-body">
+                <div class="post-meta">
+                    <span class="author">Leo Tanaka</span>
+                    <span class="sep">·</span>
+                    <span class="date">May 2, 2026</span>
+                </div>
+                <h2 class="post-title">Rust in Production: Five Hard Lessons From 18 Months of Rewriting Our Core</h2>
+                <p class="post-summary">
+                    Memory safety is real, but the steep learning curve is realer. An honest post-mortem on migrating
+                    200k lines of Go to Rust — what we gained, what we regret, and what nobody tells you.
+                </p>
+            </div>
+            <a href="#" class="card-link" aria-label="Read more"></a>
+            <div class="card-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M7 17L17 7M17 7H7M17 7v10" />
+                </svg>
+            </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="post-card" style="--i:2">
+            <div class="card-number">03</div>
+            <div class="card-body">
+                <div class="post-meta">
+                    <span class="author">Priya Menon</span>
+                    <span class="sep">·</span>
+                    <span class="date">Apr 29, 2026</span>
+                </div>
+                <h2 class="post-title">Motion Without Meaning: The Quiet UX Crime Plaguing Modern Apps</h2>
+                <p class="post-summary">
+                    When every button bounces and every modal twirls, animation loses its communicative power entirely.
+                    A deep dive into purposeful motion design and the apps that get it exactly right.
+                </p>
+            </div>
+            <a href="#" class="card-link" aria-label="Read more"></a>
+            <div class="card-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M7 17L17 7M17 7H7M17 7v10" />
+                </svg>
+            </div>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="post-card card--accent" style="--i:3">
+            <div class="card-number">04</div>
+            <div class="card-body">
+                <div class="post-meta">
+                    <span class="author">Marcus Webb</span>
+                    <span class="sep">·</span>
+                    <span class="date">Apr 26, 2026</span>
+                </div>
+                <h2 class="post-title">Designing for Distrust: How Cynical Users Are Reshaping Product Strategy</h2>
+                <p class="post-summary">
+                    Today's users arrive already suspicious. Dark patterns, broken promises, and surveillance capitalism
+                    have trained an entire generation to expect betrayal from software. Here's how to design your way
+                    out.
+                </p>
+            </div>
+            <a href="#" class="card-link" aria-label="Read more"></a>
+            <div class="card-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M7 17L17 7M17 7H7M17 7v10" />
+                </svg>
+            </div>
+        </article>
+
+        <!-- CARD 5 -->
+        <article class="post-card" style="--i:4">
+            <div class="card-number">05</div>
+            <div class="card-body">
+                <div class="post-meta">
+                    <span class="author">Chen Yilin</span>
+                    <span class="sep">·</span>
+                    <span class="date">Apr 23, 2026</span>
+                </div>
+                <h2 class="post-title">The Architecture of Fast: How Vercel Rebuilt Their Edge Runtime From Scratch</h2>
+                <p class="post-summary">
+                    Cold start times below 1ms. Global deployment in under 2 seconds. An inside look at the
+                    infrastructure decisions behind one of the fastest platforms on the web — and what other teams can
+                    steal.
+                </p>
+            </div>
+            <a href="#" class="card-link" aria-label="Read more"></a>
+            <div class="card-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M7 17L17 7M17 7H7M17 7v10" />
+                </svg>
+            </div>
+        </article>
+
+        <!-- CARD 6 -->
+        <article class="post-card" style="--i:5">
+            <div class="card-number">06</div>
+            <div class="card-body">
+                <div class="post-meta">
+                    <span class="author">Sofia Reyes</span>
+                    <span class="sep">·</span>
+                    <span class="date">Apr 20, 2026</span>
+                </div>
+                <h2 class="post-title">Color Blindness Isn't an Edge Case: A Designer's Guide to Truly Inclusive
+                    Palettes</h2>
+                <p class="post-summary">
+                    8% of men and 0.5% of women experience color vision deficiency. Yet most design systems treat
+                    accessibility as an afterthought. A practical framework for building palettes that work for
+                    everyone, from the start.
+                </p>
+            </div>
+            <a href="#" class="card-link" aria-label="Read more"></a>
+            <div class="card-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M7 17L17 7M17 7H7M17 7v10" />
+                </svg>
+            </div>
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="brand-dot"></span>
+                <span class="brand-name">Meridian</span>
+            </div>
+            <p class="footer-copy">© 2026 Meridian Publishing. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Twitter</a>
+                <a href="#">RSS</a>
+                <a href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
